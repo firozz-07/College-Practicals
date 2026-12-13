@@ -1,7 +1,7 @@
 import json
 
 student = [
-    {"name": "firoz", "id": 102},
+    {"name": "firz", "id": 102},
     {"name": "irfan", "id": 101}
 ]
 

@@ -14,3 +14,4 @@ print(subs2)
 
 find=re.search(r"\d+",text)
 print(find)
+print(re.match("18",text))
