@@ -6,6 +6,5 @@ print(" filter's Example : ",odd)
 
 double=list(map(lambda x:x*2,number))
 print("Map example : ", double)
-
 total=reduce(lambda x,y:x+y,number)
 print("Reduce Example :",total)
